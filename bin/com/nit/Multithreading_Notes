@@ -1,0 +1,68 @@
+   
+   
+      Q 1] . What is multithreading in Java?
+       --->    Multithreading is the process of executing multiple threads simultaneously
+            to perform multiple tasks at the same time within a program.
+            
+            
+      
+     Key Points:-
+     
+  --->Java supports multithreading through the "Thread class" and "Runnable interface."
+
+  --->It helps in faster execution by utilizing CPU resources efficiently.
+
+ --->Each thread runs independently and shares the same memory space.
+
+            
+            
+            
+      Q 2]. What is the difference between a process and a thread?
+       --> Ans in chart
+       
+       
+      Q 3]. How do you create a thread in Java?
+      ---->   two ways to create a thread:
+       -->  1. Extends "Thread class". 
+       -->  2.  "Runnable interface."
+       
+       
+       Q 4]. Step to create  " Thread class " ? 
+  		---> 1] Extends(Inherit)  the "Thread class " 
+  		---> 2] Override the "run() 
+  		---> 3] create an instance of class. 
+  		---> 4] start() the thread.
+ 
+       
+       Q 5]. Step to create "Runnable Interface "
+       ---> 1] implements "Runnable interface " 
+        	2] Override the "run() 
+ 	     	3] create obj of class.
+ 	     	4] create obj of thread class and pass the previous class obj in thread class constructor
+         		MyRun tr = new MyRun();
+           		Thread t = new Thread(tr);
+        	5] start() the thread.
+       
+       
+       
+       7. Can we start a thread twice in Java? Why or why not?
+       ---> No, we cannot start a thread twice.
+       --->If we try to call start() again on the same thread, 
+             IllegalThreadStateException is thrown.
+     
+       
+         Common Interview Questions on sleep()
+         
+		Q, What does Thread.sleep() do?
+		--->	It pauses the current thread for a specified time.
+
+		Q. Does sleep() release the lock?
+		---> No, it does not release the lock if used inside a synchronized block.
+
+		Q What happens if another thread interrupts a sleeping thread?
+			--->It throws an InterruptedException.
+       
+       
+       
+       
+            
